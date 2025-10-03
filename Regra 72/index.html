@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./style/style.css">
+    <title>Juros Compostos</title>
+</head>
+<body>
+    <header>
+        <h1>Juros Compostos</h1>
+    </header>
+    <main>
+        <section>
+            <h1>Oque é Juros Compostos?</h1>
+        </section>
+        <section>
+            <article>
+                <p>Os juros compostos são um tipo de cálculo de juros onde os juros são aplicados não só sobre o valor inicial de um investimento ou empréstimo, mas também sobre os juros que foram acumulados ao longo do tempo. Os juros são "capitalizados" e começam a gerar mais juros a partir do momento em que são adicionados ao saldo devedor ou de investimento.</p> 
+                <h1>Como funciona?</h1>    
+                <p>Juros Simples: Os juros são calculados apenas sobre o valor original do investimento ou do empréstimo.</p>   
+                <p>- Exemplo: Se você investir R$ 1.000,00 a uma taxa de 10% ao ano, o juros de R$ 100,00 será acrescentado todo ano, sem mudar.</p>                  
+                <p>In = Val x Ta / 100</p>
+                <p>Juros Compostos: Os juros são calculados sobre o valor inicial e sobre os juros acumulados.</p>   
+                <p>- Exemplo: Se você investir R$ 1.000,00 a uma taxa de 10% ao ano, no primeiro ano você ganha R$ 100,00 de juros. No segundo ano, você ganha 10% sobre R$ 1.100,00 ou seja, R$ 110,00. E assim por diante.</p>
+                <h1>Fórmula dos Juros Compostos:</h1>                 
+                <p>- A fórmula básica para calcular o montante com juros compostos é: </p>
+                <p>M = P x (1+i)^n</p>
+                <p>Onde:</p>                
+                <p>M = Montante final (valor total após os juros).</p>
+                <p>P = Principal (valor inicial).</p>
+                <p>i = Taxa de juros por período (como uma fração, por exemplo, 10% seria 0,10).</p>
+                <p>n = Número de períodos (geralmente anos, mas pode ser meses, dias, etc.).</p>
+                <p>- Exemplo Prático:</p>                    
+                <p>Se você investir R$ 1.000,00 a 10% ao ano, durante 3 anos, o montante final seria:</p>
+                <p>M = 1000 x (1+0,10)</p> 
+                <p>3 = 1000 x 1,331 = 1.331,00</p>                    
+                <p>Ou seja, após 3 anos, seu investimento teria crescido para R$ 1.331,00.</p>
+                <h1>Cálculo:</h1>
+                <label for="Salario"></label>
+                <p><input type="text" id="Salario"></p>
+                <p><input type="text"></p>
+            </article>
+        </section>
+    </main>
+    <main>
+        <section>
+            <h1>Regra 72</h1>
+        </section>
+        <section>
+            <article>  
+                <h1>Oque é regra 72?</h1>
+                <p>A Regra dos 72 é uma fórmula simples usada para calcular quanto tempo leva para um investimento dobrar de valor, dado uma taxa de juros composta. Ela fornece uma estimativa rápida do efeito dos juros compostos ao longo do tempo.</p>                
+                <h1>Como funciona a Regra dos 72?</h1>
+                <p>A fórmula básica é:</p>                    
+                <p>Tempo para dobrar = 72 / Taxa de Juros Anual</p>
+                <p>Onde:</p>
+                <p>Tempo para dobrar é o número de anos que o investimento levará para dobrar de valor.</p>
+                <p>Taxa de Juros Anual é a taxa de juros expressa em percentagem.</p>
+                <p>Exemplo:</p>
+                <p>Se a taxa de juros for de 6% ao ano, você pode usar a regra dos 72 para estimar quanto tempo levará para o investimento dobrar:</p>               
+                <p>72 / 6 = 12 anos</p>
+                <p>Ou seja, com uma taxa de 6% ao ano, o investimento dobrará de valor em aproximadamente 12 anos.</p>
+            </article>
+        </section>
+    </main>
+    <script src="./src/script.js"></script> 
+</body>
+</html>
